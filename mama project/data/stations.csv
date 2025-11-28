@@ -1,0 +1,17 @@
+code,city,name,state,zone
+NDLS,New Delhi,New Delhi Junction,Delhi,Northern Railway
+NZM,New Delhi,Hazrat Nizamuddin,Delhi,Northern Railway
+CSMT,Mumbai,Chhatrapati Shivaji Maharaj Terminus,Maharashtra,Central Railway
+BCT,Mumbai,Mumbai Central,Maharashtra,Western Railway
+MMCT,Mumbai,Mumbai Central (MMCT),Maharashtra,Western Railway
+ADI,Ahmedabad,Ahmedabad Junction,Gujarat,Western Railway
+SBC,Bengaluru,Kranti S R Bengaluru,Karnataka,South Western Railway
+YPR,Bengaluru,Yesvantpur Junction,Karnataka,South Western Railway
+MAS,Chennai,Chennai Central,Tamil Nadu,Southern Railway
+HWH,Kolkata,Howrah Junction,West Bengal,Eastern Railway
+PNBE,Patna,Patna Junction,Bihar,East Central Railway
+BBS,Bhubaneswar,Bhubaneswar,Odisha,East Coast Railway
+LKO,Lucknow,Lucknow NR,Uttar Pradesh,Northern Railway
+BPL,Bhopal,Bhopal Junction,Madhya Pradesh,West Central Railway
+KOTA,Kota,Kota Junction,Rajasthan,West Central Railway
+

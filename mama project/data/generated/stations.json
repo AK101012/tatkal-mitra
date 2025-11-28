@@ -1,0 +1,107 @@
+[
+  {
+    "code": "NDLS",
+    "city": "New Delhi",
+    "name": "New Delhi Junction",
+    "state": "Delhi",
+    "zone": "Northern Railway"
+  },
+  {
+    "code": "NZM",
+    "city": "New Delhi",
+    "name": "Hazrat Nizamuddin",
+    "state": "Delhi",
+    "zone": "Northern Railway"
+  },
+  {
+    "code": "CSMT",
+    "city": "Mumbai",
+    "name": "Chhatrapati Shivaji Maharaj Terminus",
+    "state": "Maharashtra",
+    "zone": "Central Railway"
+  },
+  {
+    "code": "BCT",
+    "city": "Mumbai",
+    "name": "Mumbai Central",
+    "state": "Maharashtra",
+    "zone": "Western Railway"
+  },
+  {
+    "code": "MMCT",
+    "city": "Mumbai",
+    "name": "Mumbai Central (MMCT)",
+    "state": "Maharashtra",
+    "zone": "Western Railway"
+  },
+  {
+    "code": "ADI",
+    "city": "Ahmedabad",
+    "name": "Ahmedabad Junction",
+    "state": "Gujarat",
+    "zone": "Western Railway"
+  },
+  {
+    "code": "SBC",
+    "city": "Bengaluru",
+    "name": "Kranti S R Bengaluru",
+    "state": "Karnataka",
+    "zone": "South Western Railway"
+  },
+  {
+    "code": "YPR",
+    "city": "Bengaluru",
+    "name": "Yesvantpur Junction",
+    "state": "Karnataka",
+    "zone": "South Western Railway"
+  },
+  {
+    "code": "MAS",
+    "city": "Chennai",
+    "name": "Chennai Central",
+    "state": "Tamil Nadu",
+    "zone": "Southern Railway"
+  },
+  {
+    "code": "HWH",
+    "city": "Kolkata",
+    "name": "Howrah Junction",
+    "state": "West Bengal",
+    "zone": "Eastern Railway"
+  },
+  {
+    "code": "PNBE",
+    "city": "Patna",
+    "name": "Patna Junction",
+    "state": "Bihar",
+    "zone": "East Central Railway"
+  },
+  {
+    "code": "BBS",
+    "city": "Bhubaneswar",
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "zone": "East Coast Railway"
+  },
+  {
+    "code": "LKO",
+    "city": "Lucknow",
+    "name": "Lucknow NR",
+    "state": "Uttar Pradesh",
+    "zone": "Northern Railway"
+  },
+  {
+    "code": "BPL",
+    "city": "Bhopal",
+    "name": "Bhopal Junction",
+    "state": "Madhya Pradesh",
+    "zone": "West Central Railway"
+  },
+  {
+    "code": "KOTA",
+    "city": "Kota",
+    "name": "Kota Junction",
+    "state": "Rajasthan",
+    "zone": "West Central Railway"
+  }
+]

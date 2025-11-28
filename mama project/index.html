@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RailConnect | Smart Indian Rail Bookings</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <p>TatkalMitra</p>
+      </div>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a role="menuitem" class="active" href="#">Home</a></li>
+        <li role="none"><a role="menuitem" href="#">Routes</a></li>
+        <li role="none"><a role="menuitem" href="#">Bookings</a></li>
+        <li role="none"><a role="menuitem" href="#">Support</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="ghost-btn">Login</button>
+        <button class="primary-btn">Sign Up</button>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1>Seamless Journeys Across India</h1>
+        <p class="subtitle">
+          Experience smart travel planning with our advanced multi-modal routing.
+          Connect trains, buses, and more for the perfect trip.
+        </p>
+      </div>
+
+      <div class="booking-shell">
+        <div class="travel-toggle" role="tablist" aria-label="Select travel mode">
+          <button class="toggle-btn active" role="tab" aria-selected="true" data-mode="only">
+            <span aria-hidden="true">🚆</span> Only Train
+          </button>
+          <button class="toggle-btn" role="tab" data-mode="train-train">
+            <span aria-hidden="true">🚆+</span> Train + Train
+          </button>
+          <button class="toggle-btn" role="tab" data-mode="train-bus">
+            <span aria-hidden="true">🚆🚌</span> Train + Bus
+          </button>
+        </div>
+        <form class="booking-form pill-card" data-booking-form>
+          <input type="hidden" name="travelMode" value="only" data-travel-mode />
+          <label>
+            From
+            <input type="text" placeholder="New Delhi (NDLS)" aria-label="Origin station" name="origin"
+              autocomplete="off" data-station-input="origin" />
+          </label>
+          <button class="swap-btn" type="button" aria-label="Swap stations">⇄</button>
+          <label>
+            To
+            <input type="text" placeholder="Mumbai Central (MMCT)" aria-label="Destination station" name="destination"
+              autocomplete="off" data-station-input="destination" />
+          </label>
+          <label>
+            Date
+            <input type="date" aria-label="Travel date" name="date" />
+          </label>
+          <label>
+            Class
+            <select aria-label="Coach class" name="travelClass">
+              <option>All Classes</option>
+              <option>1A - AC First</option>
+              <option>2A - AC 2 Tier</option>
+              <option>3A - AC 3 Tier</option>
+              <option>SL - Sleeper</option>
+              <option>CC - AC Chair Car</option>
+            </select>
+          </label>
+          <button type="submit" class="primary-btn submit-btn">
+            Search
+          </button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="benefits" aria-label="Key benefits">
+      <article>
+        <div class="icon-circle">₹</div>
+        <h3>Secure UPI + cards</h3>
+        <p>PCI-DSS compliant checkout with UPI, RuPay, Visa, and wallets.</p>
+      </article>
+      <article>
+        <div class="icon-circle">📡</div>
+        <h3>Live train status</h3>
+        <p>AI-powered running status and smart alerts for delays or platform changes.</p>
+      </article>
+      <article>
+        <div class="icon-circle">⚡</div>
+        <h3>Fast refunds</h3>
+        <p>Automated refund tracking with same-day credit on cancellations.</p>
+      </article>
+    </section>
+
+    <section class="trust" aria-label="Trust signals">
+      <div class="trust-copy">
+        <p class="eyebrow">Built for Bharat</p>
+        <h2>Pay how you like and travel with confidence.</h2>
+        <p>
+          Partnerships with IRCTC-authorised travel ops, RBI-compliant payment
+          providers, and top banks keep every journey protected.
+        </p>
+        <div class="payments">
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/UPI-Logo-vector.svg/2560px-UPI-Logo-vector.svg.png"
+            alt="UPI" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/RuPay.svg" alt="RuPay" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard" />
+        </div>
+      </div>
+      <div class="partners">
+        <p>Partnered with</p>
+        <div class="partner-logos">
+          <span>IRCTC Authorised Agent</span>
+          <span>Rail Mitra</span>
+          <span>State Bank of India</span>
+          <span>PhonePe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <h2>Book faster on mobile.</h2>
+        <p>Track PNRs, get platform alerts, and auto-sync favourites.</p>
+      </div>
+      <button class="primary-btn">Get app link</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 RailConnect. Built in India 🇮🇳</p>
+    <div class="footer-links">
+      <a href="#">Support</a>
+      <a href="#">Terms</a>
+      <a href="#">Accessibility</a>
+    </div>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,370 @@
+[
+  {
+    "number": "12951",
+    "name": "Mumbai Rajdhani Express",
+    "origin": "CSMT",
+    "destination": "NDLS",
+    "departure": "16:35",
+    "arrival": "08:35",
+    "duration": "16h 00m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 18"
+  },
+  {
+    "number": "12953",
+    "name": "August Kranti Rajdhani",
+    "origin": "CSMT",
+    "destination": "NDLS",
+    "departure": "17:10",
+    "arrival": "10:05",
+    "duration": "16h 55m",
+    "days": "\"Mon|Wed|Fri|Sun\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "WL 05"
+  },
+  {
+    "number": "12561",
+    "name": "Swaraj Express",
+    "origin": "BCT",
+    "destination": "NDLS",
+    "departure": "11:00",
+    "arrival": "06:10",
+    "duration": "19h 10m",
+    "days": "\"Tue|Thu|Sun\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 08"
+  },
+  {
+    "number": "12925",
+    "name": "Paschim Express",
+    "origin": "NDLS",
+    "destination": "BCT",
+    "departure": "16:45",
+    "arrival": "20:45",
+    "duration": "28h 00m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "GNWL 24"
+  },
+  {
+    "number": "12931",
+    "name": "Ahmedabad Double Decker",
+    "origin": "BCT",
+    "destination": "ADI",
+    "departure": "06:00",
+    "arrival": "12:20",
+    "duration": "6h 20m",
+    "days": "Daily",
+    "classes": [
+      "\"CC",
+      "EC\""
+    ],
+    "status": "Available 32"
+  },
+  {
+    "number": "22964",
+    "name": "Sabarmati Express",
+    "origin": "ADI",
+    "destination": "BCT",
+    "departure": "18:10",
+    "arrival": "23:55",
+    "duration": "5h 45m",
+    "days": "Daily",
+    "classes": [
+      "\"CC",
+      "2S\""
+    ],
+    "status": "Available 40"
+  },
+  {
+    "number": "22159",
+    "name": "Mumbai Chennai Superfast",
+    "origin": "BCT",
+    "destination": "MAS",
+    "departure": "13:30",
+    "arrival": "16:10",
+    "duration": "26h 40m",
+    "days": "\"Tue|Thu|Sat\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "WL 12"
+  },
+  {
+    "number": "22160",
+    "name": "Chennai Mumbai Superfast",
+    "origin": "MAS",
+    "destination": "BCT",
+    "departure": "07:15",
+    "arrival": "09:50",
+    "duration": "26h 35m",
+    "days": "\"Mon|Wed|Fri\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 18"
+  },
+  {
+    "number": "22691",
+    "name": "Rajdhani Special",
+    "origin": "SBC",
+    "destination": "NDLS",
+    "departure": "20:20",
+    "arrival": "05:55",
+    "duration": "33h 35m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 14"
+  },
+  {
+    "number": "16588",
+    "name": "Bangalore Express",
+    "origin": "BCT",
+    "destination": "SBC",
+    "departure": "22:00",
+    "arrival": "07:15",
+    "duration": "33h 15m",
+    "days": "Daily",
+    "classes": [
+      "\"2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "RAC 22"
+  },
+  {
+    "number": "16587",
+    "name": "Bangalore Express",
+    "origin": "SBC",
+    "destination": "BCT",
+    "departure": "22:30",
+    "arrival": "07:50",
+    "duration": "33h 20m",
+    "days": "Daily",
+    "classes": [
+      "\"2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 26"
+  },
+  {
+    "number": "12952",
+    "name": "Mumbai Rajdhani Express",
+    "origin": "NDLS",
+    "destination": "CSMT",
+    "departure": "16:25",
+    "arrival": "08:15",
+    "duration": "15h 50m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 20"
+  },
+  {
+    "number": "12910",
+    "name": "Garib Rath Express",
+    "origin": "NZM",
+    "destination": "ADI",
+    "departure": "15:45",
+    "arrival": "07:15",
+    "duration": "15h 30m",
+    "days": "\"Mon|Wed|Fri\"",
+    "classes": [
+      "\"3A\""
+    ],
+    "status": "RAC 12"
+  },
+  {
+    "number": "12860",
+    "name": "Gitanjali Express",
+    "origin": "HWH",
+    "destination": "CSMT",
+    "departure": "13:50",
+    "arrival": "21:20",
+    "duration": "31h 30m",
+    "days": "Daily",
+    "classes": [
+      "\"2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 38"
+  },
+  {
+    "number": "12839",
+    "name": "Howrah Chennai Mail",
+    "origin": "HWH",
+    "destination": "MAS",
+    "departure": "23:45",
+    "arrival": "06:25",
+    "duration": "30h 40m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 30"
+  },
+  {
+    "number": "12309",
+    "name": "Rajdhani Express",
+    "origin": "HWH",
+    "destination": "NZM",
+    "departure": "16:55",
+    "arrival": "10:00",
+    "duration": "17h 05m",
+    "days": "\"Mon|Tue|Wed|Thu|Sat|Sun\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 15"
+  },
+  {
+    "number": "12431",
+    "name": "Rajdhani Express",
+    "origin": "NZM",
+    "destination": "HWH",
+    "departure": "16:55",
+    "arrival": "09:55",
+    "duration": "17h 00m",
+    "days": "\"Mon|Tue|Wed|Thu|Fri|Sun\"",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A\""
+    ],
+    "status": "Available 15"
+  },
+  {
+    "number": "12628",
+    "name": "Karnataka Express",
+    "origin": "NDLS",
+    "destination": "SBC",
+    "departure": "20:20",
+    "arrival": "06:25",
+    "duration": "34h 05m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "GNWL 18"
+  },
+  {
+    "number": "12627",
+    "name": "Karnataka Express",
+    "origin": "SBC",
+    "destination": "NDLS",
+    "departure": "19:20",
+    "arrival": "09:00",
+    "duration": "37h 40m",
+    "days": "Daily",
+    "classes": [
+      "\"1A",
+      "2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 22"
+  },
+  {
+    "number": "12816",
+    "name": "Nandan Kanan Express",
+    "origin": "NDLS",
+    "destination": "BBS",
+    "departure": "07:25",
+    "arrival": "09:45",
+    "duration": "26h 20m",
+    "days": "\"Mon|Tue|Thu|Sat\"",
+    "classes": [
+      "\"2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 28"
+  },
+  {
+    "number": "12815",
+    "name": "Nandan Kanan Express",
+    "origin": "BBS",
+    "destination": "NDLS",
+    "departure": "10:55",
+    "arrival": "15:05",
+    "duration": "28h 10m",
+    "days": "Daily",
+    "classes": [
+      "\"2A",
+      "3A",
+      "SL\""
+    ],
+    "status": "Available 24"
+  },
+  {
+    "number": "12049",
+    "name": "Gatimaan Express",
+    "origin": "NZM",
+    "destination": "AGC",
+    "departure": "08:10",
+    "arrival": "09:50",
+    "duration": "1h 40m",
+    "days": "Daily",
+    "classes": [
+      "\"EC",
+      "CC\""
+    ],
+    "status": "Available 50"
+  },
+  {
+    "number": "12144",
+    "name": "Shatabdi Express",
+    "origin": "LKO",
+    "destination": "NDLS",
+    "departure": "06:10",
+    "arrival": "11:10",
+    "duration": "5h 00m",
+    "days": "\"Mon|Tue|Wed|Thu|Fri|Sat\"",
+    "classes": [
+      "\"EC",
+      "CC\""
+    ],
+    "status": "Available 45"
+  }
+]

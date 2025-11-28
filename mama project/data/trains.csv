@@ -1,0 +1,25 @@
+number,name,origin,destination,departure,arrival,duration,days,classes,status
+12951,Mumbai Rajdhani Express,CSMT,NDLS,16:35,08:35,16h 00m,Daily,"1A|2A|3A",Available 18
+12953,August Kranti Rajdhani,CSMT,NDLS,17:10,10:05,16h 55m,"Mon|Wed|Fri|Sun","1A|2A|3A",WL 05
+12561,Swaraj Express,BCT,NDLS,11:00,06:10,19h 10m,"Tue|Thu|Sun","1A|2A|3A",Available 08
+12925,Paschim Express,NDLS,BCT,16:45,20:45,28h 00m,Daily,"1A|2A|3A|SL",GNWL 24
+12931,Ahmedabad Double Decker,BCT,ADI,06:00,12:20,6h 20m,Daily,"CC|EC",Available 32
+22964,Sabarmati Express,ADI,BCT,18:10,23:55,5h 45m,Daily,"CC|2S",Available 40
+22159,Mumbai Chennai Superfast,BCT,MAS,13:30,16:10,26h 40m,"Tue|Thu|Sat","1A|2A|3A|SL",WL 12
+22160,Chennai Mumbai Superfast,MAS,BCT,07:15,09:50,26h 35m,"Mon|Wed|Fri","1A|2A|3A|SL",Available 18
+22691,Rajdhani Special,SBC,NDLS,20:20,05:55,33h 35m,Daily,"1A|2A|3A",Available 14
+16588,Bangalore Express,BCT,SBC,22:00,07:15,33h 15m,Daily,"2A|3A|SL",RAC 22
+16587,Bangalore Express,SBC,BCT,22:30,07:50,33h 20m,Daily,"2A|3A|SL",Available 26
+12952,Mumbai Rajdhani Express,NDLS,CSMT,16:25,08:15,15h 50m,Daily,"1A|2A|3A",Available 20
+12910,Garib Rath Express,NZM,ADI,15:45,07:15,15h 30m,"Mon|Wed|Fri","3A",RAC 12
+12860,Gitanjali Express,HWH,CSMT,13:50,21:20,31h 30m,Daily,"2A|3A|SL",Available 38
+12839,Howrah Chennai Mail,HWH,MAS,23:45,06:25,30h 40m,Daily,"1A|2A|3A|SL",Available 30
+12309,Rajdhani Express,HWH,NZM,16:55,10:00,17h 05m,"Mon|Tue|Wed|Thu|Sat|Sun","1A|2A|3A",Available 15
+12431,Rajdhani Express,NZM,HWH,16:55,09:55,17h 00m,"Mon|Tue|Wed|Thu|Fri|Sun","1A|2A|3A",Available 15
+12628,Karnataka Express,NDLS,SBC,20:20,06:25,34h 05m,Daily,"1A|2A|3A|SL",GNWL 18
+12627,Karnataka Express,SBC,NDLS,19:20,09:00,37h 40m,Daily,"1A|2A|3A|SL",Available 22
+12816,Nandan Kanan Express,NDLS,BBS,07:25,09:45,26h 20m,"Mon|Tue|Thu|Sat","2A|3A|SL",Available 28
+12815,Nandan Kanan Express,BBS,NDLS,10:55,15:05,28h 10m,Daily,"2A|3A|SL",Available 24
+12049,Gatimaan Express,NZM,AGC,08:10,09:50,1h 40m,Daily,"EC|CC",Available 50
+12144,Shatabdi Express,LKO,NDLS,06:10,11:10,5h 00m,"Mon|Tue|Wed|Thu|Fri|Sat","EC|CC",Available 45
+

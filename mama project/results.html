@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RailConnect | Search Results</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="results-body">
+    <header class="results-nav">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <p>TatkalMitra</p>
+      </div>
+      <a href="index.html" class="ghost-btn small">Modify search</a>
+    </header>
+
+    <main class="results-page">
+      <section class="results-summary">
+        <p class="eyebrow" data-route-label>Loading route…</p>
+        <h1 data-route-title>Searching trains</h1>
+        <p class="subtitle" data-route-date></p>
+        <div class="result-meta">
+          <p>
+            <strong>Class:</strong>
+            <span data-route-class>--</span>
+          </p>
+          <p>
+            <strong>Passengers:</strong> 1 Adult
+          </p>
+        </div>
+      </section>
+
+      <section class="results-list">
+        <p class="eyebrow">Available trains</p>
+        <div data-results-list class="results-grid"></div>
+        <p class="empty-state" data-empty-state hidden>
+          No scheduled trains were found for this route. Try choosing a nearby
+          station or another date.
+        </p>
+        <p class="alert waitlist" data-waitlist-note hidden>
+          Direct seats are waitlisted. Explore multi-leg journeys below for faster confirmation.
+        </p>
+      </section>
+
+      <section class="alternates">
+        <div class="alternate-section" data-train-train hidden>
+          <div class="alternate-header">
+            <div>
+              <p class="eyebrow">Train + Train</p>
+              <h2>Alternate trains via smart hops</h2>
+            </div>
+          </div>
+          <div class="multi-grid" data-train-train-list></div>
+        </div>
+        <div class="alternate-section" data-train-bus hidden>
+          <div class="alternate-header">
+            <div>
+              <p class="eyebrow">Train + Bus</p>
+              <h2>Complete the last leg by bus</h2>
+            </div>
+          </div>
+          <div class="multi-grid" data-train-bus-list></div>
+        </div>
+      </section>
+    </main>
+
+    <section class="cta results-cta">
+      <div>
+        <h2>Get live updates on your phone.</h2>
+        <p>Save routes, receive delay alerts, and access offline tickets.</p>
+      </div>
+      <button class="primary-btn">Send download link</button>
+    </section>
+
+    <div class="booking-modal" role="dialog" aria-modal="true" hidden>
+      <div class="booking-modal__card">
+        <button class="ghost-btn small close-btn" data-close-booking>&times;</button>
+        <div class="booking-summary">
+          <p class="eyebrow">Reserve seat</p>
+          <h3 data-booking-train>Train</h3>
+          <p data-booking-route></p>
+          <p data-booking-time></p>
+        </div>
+        <form class="booking-form booking-form--modal" data-booking-details>
+          <label>
+            Passenger name
+            <input type="text" name="passengerName" placeholder="Full name" required />
+          </label>
+          <label>
+            Age
+            <input type="number" name="age" min="1" max="110" placeholder="32" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="name@email.com" required />
+          </label>
+          <label>
+            ID proof
+            <input type="text" name="idProof" placeholder="Aadhaar / Driving license" required />
+          </label>
+          <button type="submit" class="primary-btn">Confirm booking</button>
+        </form>
+        <div class="booking-success" data-booking-success hidden>
+          <h3>Booking confirmed 🎉</h3>
+          <p>Your e-ticket and PNR have been shared to your email address.</p>
+          <button class="secondary-btn" data-close-booking>Close</button>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2025 RailConnect. Built in India 🇮🇳</p>
+      <div class="footer-links">
+        <a href="#">Support</a>
+        <a href="#">Terms</a>
+        <a href="#">Accessibility</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
+
